@@ -1,0 +1,89 @@
+:root { --luz: #ffaf9c; --reflexo: #85e6ff; --tipo: Bricolage, sans-serif; --estilo: normal; }
+[data-game="cyberpunk"] { --luz: #ffea55; --reflexo: #ff579e; --tipo: Chakra, sans-serif; --estilo: normal; }
+[data-game="portal"] { --luz: #7edfff; --reflexo: #ffa359; --tipo: Chakra, sans-serif; --estilo: normal; }
+[data-game="alien"] { --luz: #bdef71; --reflexo: #448b78; --tipo: Chakra, sans-serif; --estilo: normal; }
+[data-game="soma"] { --luz: #8dded6; --reflexo: #8777ab; --tipo: Chakra, sans-serif; --estilo: normal; }
+[data-game="deadspace"] { --luz: #97e9ff; --reflexo: #b68152; --tipo: Chakra, sans-serif; --estilo: normal; }
+[data-game="phasmo"] { --luz: #90ffb6; --reflexo: #72a5cd; --tipo: Chakra, sans-serif; --estilo: normal; }
+[data-game="elden"] { --luz: #e4c577; --reflexo: #a1b29c; --tipo: Georgia, serif; --estilo: normal; }
+[data-game="bg3"] { --luz: #fcc28e; --reflexo: #aa799b; --tipo: Georgia, serif; --estilo: normal; }
+[data-game="zelda"] { --luz: #99edc5; --reflexo: #e9d299; --tipo: Georgia, serif; --estilo: normal; }
+[data-game="clair"] { --luz: #eacfb1; --reflexo: #a69ac5; --tipo: Georgia, serif; --estilo: normal; }
+[data-game="hollow"] { --luz: #c3ebff; --reflexo: #9990dd; --tipo: Georgia, serif; --estilo: normal; }
+[data-game="hades"] { --luz: #ffa183; --reflexo: #88e8ce; --tipo: Georgia, serif; --estilo: normal; }
+[data-game="hades2"] { --luz: #a9f3c8; --reflexo: #eb9abc; --tipo: Georgia, serif; --estilo: normal; }
+[data-game="gow"] { --luz: #b7dcea; --reflexo: #ec837a; --tipo: Georgia, serif; --estilo: normal; }
+[data-game="re4"] { --luz: #ffada2; --reflexo: #ac8b75; --tipo: Georgia, serif; --estilo: italic; }
+[data-game="silent"] { --luz: #e0d5a6; --reflexo: #9eafa0; --tipo: Georgia, serif; --estilo: italic; }
+[data-game="alan"] { --luz: #e0fca9; --reflexo: #e6b68b; --tipo: Georgia, serif; --estilo: italic; }
+[data-game="outlast"] { --luz: #bbdfa1; --reflexo: #6b946d; --tipo: Georgia, serif; --estilo: italic; }
+[data-game="amnesia"] { --luz: #f4c08b; --reflexo: #97a387; --tipo: Georgia, serif; --estilo: italic; }
+[data-game="little"] { --luz: #ffdb79; --reflexo: #a6a9d1; --tipo: Georgia, serif; --estilo: italic; }
+[data-game="blue"] { --luz: #b7d2ff; --reflexo: #dca471; --tipo: Georgia, serif; --estilo: italic; }
+[data-game="rdr2"] { --luz: #ff9a87; --reflexo: #ecba89; --tipo: Georgia, serif; --estilo: italic; }
+[data-game="gtaiv"] { --luz: #e6daca; --reflexo: #89a6ba; --tipo: Georgia, serif; --estilo: italic; }
+[data-game="minecraft"] { --luz: #aded74; --reflexo: #c99a70; --tipo: Bricolage, sans-serif; --estilo: normal; }
+[data-game="stardew"] { --luz: #ffda87; --reflexo: #a6e693; --tipo: Bricolage, sans-serif; --estilo: normal; }
+[data-game="lego"] { --luz: #ffda64; --reflexo: #99b4ed; --tipo: Bricolage, sans-serif; --estilo: normal; }
+[data-game="ittakes"] { --luz: #ffba91; --reflexo: #9ae6ce; --tipo: Bricolage, sans-serif; --estilo: normal; }
+[data-game="sims"] { --luz: #96f0a6; --reflexo: #85ceff; --tipo: Bricolage, sans-serif; --estilo: normal; }
+[data-game="balatro"] { --luz: #ff9f91; --reflexo: #8de6e1; --tipo: Bricolage, sans-serif; --estilo: normal; }
+[data-game="outer"] { --luz: #ffcc87; --reflexo: #95d1cf; --tipo: Bricolage, sans-serif; --estilo: normal; }
+[data-game="gt7"] { --luz: #bbdeff; --reflexo: #ff888b; --tipo: Chakra, sans-serif; --estilo: italic; }
+[data-game="fc25"] { --luz: #bfff63; --reflexo: #77cbe9; --tipo: Chakra, sans-serif; --estilo: italic; }
+[data-game="forza"] { --luz: #ff99d6; --reflexo: #ffce80; --tipo: Chakra, sans-serif; --estilo: italic; }
+[data-game="gtav"] { --luz: #aff3bc; --reflexo: #e4ba87; --tipo: Chakra, sans-serif; --estilo: italic; }
+.grade { gap: clamp(12px,2vw,28px); perspective: 1400px; }
+.card-jogo { position: relative; isolation: isolate; border: 0; border-radius: 3px 18px 3px 3px; overflow: visible; background: #18161c; box-shadow: 0 6px 0 -3px color-mix(in srgb,var(--luz) 38%,#141116),0 14px 25px -18px black; }
+.card-jogo>a { display: grid; position: relative; overflow: hidden; border-radius: inherit; isolation: isolate; }
+.card-jogo .arte,.card-jogo .card-corpo { grid-area: 1/1; }
+.card-jogo .arte { aspect-ratio: 2/3; width: 100%; height: auto; overflow: hidden; }
+.card-jogo .arte img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.card-jogo .card-corpo { align-self: end; padding: 48px 14px 17px; background: linear-gradient(transparent,#0d0d13e8 44%,#0e0d13); z-index: 1; border-bottom: 2px solid var(--luz); }
+.card-jogo .card-corpo h3,[data-game] .produto h1 { font-family: var(--tipo); font-style: var(--estilo); color: var(--luz); line-height: 1.04; text-shadow: 0 2px 5px #050407; }
+.card-jogo small,[data-game] .ficha-tags span { font: 700 11px/1.3 Chakra,sans-serif; letter-spacing: .06em; text-transform: uppercase; color: white; }
+.card-jogo>a::after { content:''; position:absolute; inset:0; pointer-events:none; z-index:2; opacity:0; background:radial-gradient(circle at var(--x,50%) var(--y,20%),color-mix(in srgb,var(--reflexo) 35%,transparent),transparent 45%); transition:opacity .2s; }
+.card-jogo:focus-within>a::after,.card-jogo:hover>a::after { opacity:1; }
+[data-game] .ficha-destaque { border:0; border-bottom:2px solid var(--luz); border-radius:0; background:#121017; }
+[data-game] .produto h1 { font-size:clamp(42px,5.4vw,86px); max-width:18ch; }
+[data-game] .ficha-tags span { border-radius:0; border-color:var(--luz); }
+[data-game] .botao,.quadro .botao { background:linear-gradient(110deg,var(--luz),color-mix(in srgb,var(--luz) 65%,var(--reflexo))); color:#18101b; border:0; clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%); }
+[data-game] #conversa { background:linear-gradient(110deg,color-mix(in srgb,var(--reflexo) 19%,#15121b),#121019); border-top:2px solid var(--luz); }
+[data-game] #conversa h2 { color:var(--luz); font-family:var(--tipo); }
+.comentario-comunidade header { width:fit-content; }
+[data-game] .comentario-comunidade { border:0; padding:14px 0; }
+[data-game] .comentario-comunidade p { border-left:3px solid var(--reflexo); padding:12px 18px; background:linear-gradient(90deg,#0e0b14bd,transparent); }
+[data-game] #videos .painel { border:0; border-radius:0; border-left:3px solid var(--reflexo); }
+[data-game] #videos h2 { color:var(--luz); font-family:var(--tipo); }
+.botao,.secundario,.alternativa,.chamada,.campanha,.card-jogo { transition:transform .2s ease,box-shadow .2s ease,filter .2s ease; }
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+ .card-jogo:is(:hover,:focus-within) { z-index:2; transform:perspective(750px) translateY(-7px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)); box-shadow:0 0 0 1px var(--luz),0 16px 40px -15px var(--reflexo); }
+ .card-jogo:hover .arte img { transform:scale(1.055); }
+ :is(.botao,.secundario,.alternativa,.fan-card,.campanha,.chamada):hover { transform:translateY(-3px); filter:brightness(1.1); box-shadow:0 5px 20px -10px var(--reflexo); }
+}
+:is(.card-jogo,.botao,.secundario,.alternativa,.chamada):active { filter:brightness(1.2); transform:scale(.98); }
+.bau-flutuante { position:fixed; right:max(12px,env(safe-area-inset-right)); bottom:max(15px,env(safe-area-inset-bottom)); z-index:12; width:82px; display:grid; justify-items:center; color:#fff1bc; text-decoration:none; filter:drop-shadow(0 5px 7px #220d32); }
+.bau-flutuante svg { width:100%; overflow:visible; filter:drop-shadow(0 0 5px #e77ac3); }
+.bau-flutuante span { background:#29172c; border:1px solid #eca9cd; border-radius:20px; padding:1px 8px; font:700 12px Chakra,sans-serif; }
+.bau-flutuante:hover { filter:drop-shadow(0 0 9px #f794d9); }
+@media(prefers-reduced-motion:no-preference) { .bau-flutuante svg { animation:voar 2.6s ease-in-out infinite alternate; } @keyframes voar { from { transform:translateY(3px) rotate(-5deg); } to { transform:translateY(-7px) rotate(5deg); } } }
+@media(max-width:680px) { .bau-flutuante { width:54px; right:6px; } .bau-flutuante span { font-size:9px; } footer { padding-bottom:80px; } .card-jogo .card-corpo { padding:42px 9px 10px; } }
+@media(prefers-reduced-motion:reduce) { .card-jogo,.card-jogo img,.botao,.secundario,.alternativa,.chamada { transition:none; } }
+[data-game=cyberpunk] .produto h1 { color:#ffed52; font-style:italic; text-transform:uppercase; text-shadow:2px 2px #1f1821,4px 2px #eb568c; }
+[data-game=minecraft] .produto h1,[data-game=stardew] .produto h1 { font-family:monospace; letter-spacing:-.06em; text-shadow:3px 4px #25412a; }
+[data-game=elden] .produto h1,[data-game=clair] .produto h1,[data-game=bg3] .produto h1 { font-weight:500; font-variant:small-caps; letter-spacing:.01em; }
+[data-game=blue] .ficha-destaque { outline:1px solid #a7bfdf80; outline-offset:-9px; }
+[data-game=silent] .produto h1,[data-game=outlast] .produto h1 { font-family:monospace; letter-spacing:-.09em; text-transform:uppercase; }
+.quadro:nth-child(2) :is(h2,em) { font-family:Georgia,serif; font-weight:500; color:#cbdcff; }
+.quadro:nth-child(3) h2 { font-family:Chakra,sans-serif; color:#c5f1df; }
+.quadro:nth-child(4) h2 { font-family:Chakra,sans-serif; font-style:italic; color:#ffd3a3; }
+.revista #agenda,.revista #premios,.revista .parada { position:relative; isolation:isolate; border-radius:0; border:0; }
+.revista #agenda { background:linear-gradient(90deg,#121723f7,#141522c9),url('../imagens/cenas/outer.webp') 50% 45%/cover; border-left:3px solid #85e5d8; }
+#agenda h2 { font:italic 500 clamp(32px,4vw,58px)/1 Georgia,serif; color:#aaf6e6; }
+.revista .agenda dt { background:#93e6d5; color:#13262c; border:0; clip-path:polygon(0 0,100% 0,100% 78%,88% 100%,0 100%); }
+#premios h2 { font:500 clamp(32px,4vw,58px)/1 Georgia,serif; color:#ffe3a7; }
+#premios summary { background:linear-gradient(90deg,#53364488,transparent); border:0; border-bottom:1px solid #987b69; border-radius:0; }
+.quiz-box { position:relative; border-radius:0 24px 0 24px; border-color:#996b91; box-shadow:inset 0 2px #e8a6da; }
+.quiz-box .alternativa { border-radius:2px 15px 2px 2px; border-left:3px solid #be93d3; background:linear-gradient(115deg,#332537,#211c26); }
+.quiz-box .alternativa:has(input:checked) { border-color:#b9ffe6; box-shadow:0 0 16px #8bf9d733; color:#bdffeb; }
+@media(pointer:coarse) { .card-jogo:active>a::after { opacity:1; } }
