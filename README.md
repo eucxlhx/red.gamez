@@ -6,7 +6,7 @@ A RedGamez é uma loja de jogos para PC, consoles e dispositivos móveis. O visi
 
 [Repositório do projeto](https://github.com/eucxlhx/red.gamez)
 
-![Página inicial da RedGamez](docs/prints/01-home.png)
+![Página inicial da RedGamez](docs/prints/home-atual.png)
 
 ## A vitrine arcade
 
@@ -14,7 +14,9 @@ Os títulos têm tratamentos gráficos próprios. Cyberpunk 2077 combina amarelo
 
 Na abertura, o carrossel troca de destaque a cada cinco segundos e permite escolher pelas miniaturas, usar o teclado ou deslizar no celular. O visitante pode desligar a troca automática. O dragão vermelho identifica a loja no cabeçalho e no ícone da aba. No canto da tela, o baú da **Lucky Box** flutua e acompanha a rolagem. Um toque leva à área do sorteio semanal. No celular, o atalho ocupa menos espaço, e os efeitos de movimento respeitam a preferência de animação reduzida.
 
-![Exemplo visual das capas temáticas e do atalho da Lucky Box](docs/prints/17-catalogo-arcade.png)
+![Inclinação das capas e deslocamento do reflexo ao passar o mouse pelo catálogo](docs/prints/capas-em-movimento.gif)
+
+[Ver o catálogo em imagem estática](docs/prints/catalogo-atual.png)
 
 ## Catálogo, filtros e lista de desejos
 
@@ -31,7 +33,7 @@ A instalação inclui **34 jogos, dos quais 10 são de terror**. O catálogo re�
 
 Os filtros podem ser combinados e continuam ativos ao mudar de página. Ao favoritar um jogo, o cliente guarda também o preço daquele dia. Se o preço cair, a lista de desejos mostra o valor anterior ao lado do atual.
 
-![Busca com filtros combinados](docs/prints/04-filtros.png)
+![Catálogo filtrado pelo gênero Terror](docs/prints/filtro-terror.png)
 
 ## Dentro de um jogo
 
@@ -43,7 +45,6 @@ Há dois espaços para participar. Em **Opiniões de quem joga**, o cliente cone
 
 A central reúne matérias ilustradas sobre Blue Prince, Outer Wilds e Hades, enquetes, calendário e cobertura do The Game Awards. Cada conta pode votar uma vez por matéria e alterar o próprio voto. O ranking mostra os mais vendidos da RedGamez. Pelo nome do autor de uma opinião, o leitor chega ao perfil público com apelido, foto, biografia e plataforma preferida.
 
-![Central de Comunidade](docs/prints/09-comunidade.png)
 
 ## Quizzes
 
@@ -51,7 +52,6 @@ O quiz **para descobrir o que jogar** combina objetivo, ritmo, companhia e o que
 
 Por exemplo, investigação, ritmo calmo, jogo solo e quebra-cabeças favorecem **Blue Prince**. Construção, liberdade criativa e companhia favorecem **Minecraft**. Os quizzes de fã de **Cyberpunk 2077** e **Lucia** têm outra dinâmica: cada um usa quatro perguntas para chegar a um dos três perfis de resultado.
 
-![Resultado do quiz com recomendações explicadas](docs/prints/03-quiz-resultado.png)
 
 ## Carrinho, campanhas e Lucky Box
 
@@ -69,7 +69,6 @@ O cliente confere as quantidades, as promoções por jogo, o cupom aplicado e o 
 
 **Exemplo com os preços iniciais.** GTA V custa R$ 99,99 e GTA IV custa R$ 79,90. Com uma unidade de cada, o bruto é R$ 179,89 e o desconto no GTA IV é R$ 39,95. O total antes do cupom é R$ 139,94. Um cupom de 10% desconta R$ 13,99 e deixa o total em R$ 125,95.
 
-![Carrinho com promoções e cupom](docs/prints/05-carrinho.png)
 
 ## Área administrativa e requisitos acadêmicos
 
@@ -83,7 +82,6 @@ O cliente confere as quantidades, as promoções por jogo, o cupom aplicado e o 
 
 O painel também inclui dashboard, pedidos por status, estoque baixo, vendas mensais e relatório imprimível por período e status. O gerente cuida da operação da loja. A administração de usuários fica restrita ao administrador. A aplicação bloqueia o login por 15 minutos após cinco tentativas inválidas.
 
-![Dashboard administrativo](docs/prints/07-painel.png)
 
 ## Tecnologias e organização
 
@@ -136,14 +134,8 @@ Evandro usa o mesmo e-mail nas duas áreas. O login da loja e o do painel consul
 
 [Diagrama de classes editável](docs/diagramas/classes.dot) · [Modelo do banco editável](docs/diagramas/banco.dot) · [Definição integral das tabelas](database/redgamez.sql)
 
-## Telas da versão entregue
+## Catálogo no celular
 
-| Descoberta | Compra | Administração |
-|---|---|---|
-| [Home no celular](docs/prints/02-mobile.png) | [Carrinho com combo e cupom](docs/prints/05-carrinho.png) | [Dashboard](docs/prints/07-painel.png) |
-| [Resultado explicado do quiz](docs/prints/03-quiz-resultado.png) | [Histórico do cliente](docs/prints/06-meus-pedidos.png) | [Pedido e seus descontos](docs/prints/08-pedido-painel.png) |
-| [Filtros combinados](docs/prints/04-filtros.png) | [Página de Blue Prince](docs/prints/10-jogo.png) | [Relatório de vendas](docs/prints/11-relatorio.png) |
-| [Central de Comunidade](docs/prints/09-comunidade.png) | [Campanhas e Lucky Box](docs/prints/13-ofertas.png) | [Acesso à conta](docs/prints/14-login.png) |
-| [Opiniões sobre Blue Prince](docs/prints/12-opinioes.png) | [História ilustrada](docs/prints/15-historia.png) | [Perfil de jogador](docs/prints/16-perfil.png) |
+![Capas com cores por jogo e atalho flutuante da Lucky Box no celular](docs/prints/catalogo-celular.png)
 
 [Créditos e fontes das mídias](docs/midias.md) · [Testes registrados](docs/testes.md) · [Roteiro de apresentação](docs/video-2-minutos.md)
